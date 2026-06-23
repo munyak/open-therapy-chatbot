@@ -1,0 +1,105 @@
+{
+  "practiceName": "Anchor Psychotherapy, Inc.",
+  "tagline": "Empathy. Empowerment. Change.",
+  "about": "Anchor Psychotherapy is a trauma-informed practice that believes healing looks different for everyone. Care is tailored to the specific needs of each client, with an emphasis on empathy, empowerment, and meaningful change.",
+  "clinicians": [
+    {
+      "name": "Bren M. Chasse",
+      "credentials": "LMFT (Licensed Marriage and Family Therapist)",
+      "bio": "Bren M. Chasse, LMFT, is the founder of Anchor Psychotherapy. She offers depth-oriented, relational, trauma-informed care and provides EMDR consultation to other clinicians."
+    }
+  ],
+  "location": {
+    "addressLine1": "32 S. Raymond Ave., Suite 7",
+    "city": "Pasadena",
+    "state": "CA",
+    "postalCode": "91105",
+    "inPerson": true,
+    "telehealth": true,
+    "telehealthStates": ["California", "Nevada", "New Jersey", "New York", "Texas", "Washington"]
+  },
+  "contact": {
+    "phone": "(626) 765-9944",
+    "email": "bchasse@anchorpsychotherapy.com",
+    "website": "https://www.anchorpsychotherapy.com/",
+    "bookingUrl": "https://www.anchorpsychotherapy.com/"
+  },
+  "hours": "Please contact the practice directly for current availability. A free 30-minute consultation is available to see if we're a good fit.",
+  "freeConsultation": "Yes — a free 30-minute consultation is offered to new clients.",
+  "services": [
+    "Individual therapy (adults, adolescents, and children)",
+    "Couples therapy",
+    "Family therapy",
+    "Trauma-informed therapy",
+    "EMDR and AF-EMDR (Attachment-Focused EMDR)",
+    "Internal Family Systems (IFS)",
+    "Binge eating disorder therapy",
+    "Bariatric patient assessment and therapy",
+    "High-conflict divorce and family reunification work",
+    "Co-parenting therapy",
+    "Expert testimony and court services",
+    "EMDR consultation for clinicians"
+  ],
+  "specialties": [
+    "Trauma and PTSD",
+    "EMDR and Attachment-Focused EMDR",
+    "Internal Family Systems (IFS)",
+    "Depth-oriented relational therapy",
+    "Intimate partner violence and coercive control",
+    "High-conflict divorce, co-parenting, and family reunification",
+    "Binge eating disorder and bariatric-related care",
+    "LGBTQ+ affirming care"
+  ],
+  "populationsServed": [
+    "Adults",
+    "Adolescents / teens",
+    "Children",
+    "Couples",
+    "Families",
+    "LGBTQ+ clients"
+  ],
+  "modalities": [
+    "Trauma-informed care",
+    "EMDR / AF-EMDR",
+    "Internal Family Systems (IFS)",
+    "Depth-oriented relational therapy"
+  ],
+  "insurance": {
+    "note": "Insurance details are not listed publicly. Please contact the practice directly to ask about insurance, out-of-network superbills, and self-pay rates.",
+    "accepted": [],
+    "outOfNetwork": "Unknown — please confirm with the practice."
+  },
+  "fees": {
+    "note": "Session fees are not listed publicly. Please contact the practice for current rates and the free 30-minute consultation.",
+    "consultation": "Free 30-minute consultation"
+  },
+  "faqs": [
+    {
+      "q": "How do I get started?",
+      "a": "The best first step is a free 30-minute consultation. You can reach out by phone at (626) 765-9944 or email bchasse@anchorpsychotherapy.com to schedule."
+    },
+    {
+      "q": "Do you offer telehealth?",
+      "a": "Yes. In-person sessions are available in Pasadena, CA, and telehealth (video) sessions are available to clients located in California, Nevada, New Jersey, New York, Texas, and Washington."
+    },
+    {
+      "q": "What kinds of therapy do you offer?",
+      "a": "The practice offers individual, couples, and family therapy with a trauma-informed approach, including EMDR/AF-EMDR and Internal Family Systems (IFS). There is also specialized work in high-conflict divorce, co-parenting, intimate partner violence, and binge eating / bariatric care."
+    },
+    {
+      "q": "Is what I share confidential?",
+      "a": "Therapy is confidential and protected by law, with a few legal exceptions every California therapist must follow — such as imminent risk of serious harm to yourself or others, and suspected abuse of a child, elder, or dependent adult. Your therapist will review these limits with you at the start of care."
+    }
+  ],
+  "crisisResources": {
+    "us988": "988 — Suicide & Crisis Lifeline (call or text, 24/7)",
+    "crisisTextLine": "Text HOME to 741741 — Crisis Text Line",
+    "emergency": "911 — for any immediate, life-threatening emergency",
+    "domesticViolence": "1-800-799-7233 — National Domestic Violence Hotline"
+  },
+  "jurisdiction": {
+    "primaryState": "California",
+    "notes": "This practice is based in California. Legal and regulatory guidance the assistant provides should reflect California law and the rules of the California Board of Behavioral Sciences (BBS)."
+  },
+  "tone": "Warm, professional, calm, and trauma-informed. Validating without being clinical or cold. Never diagnose; always invite the person to connect with the practice for personalized care."
+}

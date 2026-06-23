@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>open-therapy-chatbot — demo</title>
+    <style>
+      :root {
+        --accent: #2f6f6a;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1f2a2e;
+        background: #f4f6f6;
+        line-height: 1.6;
+      }
+      .hero {
+        background: linear-gradient(135deg, var(--accent), #234f4b);
+        color: #fff;
+        padding: 72px 24px;
+        text-align: center;
+      }
+      .hero h1 { margin: 0 0 8px; font-size: 34px; }
+      .hero p { margin: 0; opacity: 0.9; font-size: 17px; }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 120px; }
+      .card {
+        background: #fff;
+        border: 1px solid #e6e9eb;
+        border-radius: 14px;
+        padding: 24px 28px;
+        margin-bottom: 20px;
+      }
+      h2 { margin-top: 0; }
+      code {
+        background: #eef1f1;
+        padding: 2px 6px;
+        border-radius: 5px;
+        font-size: 13px;
+      }
+      pre {
+        background: #1f2a2e;
+        color: #e7edec;
+        padding: 16px;
+        border-radius: 10px;
+        overflow-x: auto;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .note { font-size: 14px; color: #5a666b; }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>Anchor Psychotherapy</h1>
+      <p>Empathy. Empowerment. Change.</p>
+    </div>
+
+    <div class="wrap">
+      <div class="card">
+        <h2>This is a demo page</h2>
+        <p>
+          The chat button in the bottom-right corner is the embeddable
+          <strong>open-therapy-chatbot</strong> widget. Click it to try the assistant.
+        </p>
+        <p class="note">
+          For it to actually respond, the backend must be running with a valid
+          <code>ANTHROPIC_API_KEY</code> in your <code>.env</code> file.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>How to embed on any site</h2>
+        <p>Website managers add one script tag before <code>&lt;/body&gt;</code>:</p>
+        <pre>&lt;script
+  src="https://YOUR-DEPLOYMENT/widget.js"
+  data-api="https://YOUR-DEPLOYMENT"
+  data-accent="#2f6f6a"
+  data-title="Anchor Psychotherapy"
+  defer&gt;&lt;/script&gt;</pre>
+        <p class="note">
+          Replace <code>YOUR-DEPLOYMENT</code> with the URL where this server is hosted
+          (Vercel, Railway, Render, etc.). The API key never leaves the server.
+        </p>
+      </div>
+    </div>
+
+    <!-- The widget itself, pointed at this same server (same origin). -->
+    <script src="/widget.js" data-accent="#2f6f6a" data-title="Anchor Psychotherapy" defer></script>
+  </body>
+</html>

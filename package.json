@@ -1,0 +1,30 @@
+{
+  "name": "open-therapy-chatbot",
+  "version": "1.0.0",
+  "description": "An open-source, embeddable AI chatbot for therapy practices. Knowledgeable about DSM-5 and California therapy law, configurable for any practice, with a secure server-side Claude API proxy.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "therapy",
+    "chatbot",
+    "mental-health",
+    "claude",
+    "anthropic",
+    "widget",
+    "embeddable",
+    "psychotherapy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
