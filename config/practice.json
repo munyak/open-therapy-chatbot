@@ -1,105 +1,147 @@
 {
-  "practiceName": "Anchor Psychotherapy, Inc.",
-  "tagline": "Empathy. Empowerment. Change.",
-  "about": "Anchor Psychotherapy is a trauma-informed practice that believes healing looks different for everyone. Care is tailored to the specific needs of each client, with an emphasis on empathy, empowerment, and meaningful change.",
+  "practiceName": "KaNun Wellness Psychology",
   "clinicians": [
     {
-      "name": "Bren M. Chasse",
-      "credentials": "LMFT (Licensed Marriage and Family Therapist)",
-      "bio": "Bren M. Chasse, LMFT, is the founder of Anchor Psychotherapy. She offers depth-oriented, relational, trauma-informed care and provides EMDR consultation to other clinicians."
+      "name": "Dr. Jeneve Kanaventi",
+      "credentials": "Psy.D., Licensed Clinical Psychologist",
+      "license": "Psy28663",
+      "bio": "Dr. Jeneve Kanaventi is a licensed clinical psychologist in Los Angeles with expertise in trauma-informed care, family systems, and high-conflict family dynamics. With over a decade of clinical experience, she specializes in helping individuals, couples, and families navigate complex emotional and relational challenges.",
+      "specialties": [
+        "Trauma-informed care",
+        "Anxiety and depression",
+        "Grief and loss",
+        "Couples and family therapy",
+        "High-conflict family systems",
+        "Reunification therapy",
+        "Co-parenting support",
+        "Child-focused interventions"
+      ],
+      "modalities": [
+        "Psychodynamic therapy",
+        "Cognitive Behavioral Therapy (CBT)",
+        "Trauma-Focused CBT",
+        "Dialectical Behavior Therapy (DBT)",
+        "Seeking Safety",
+        "Attachment-based approaches"
+      ],
+      "populations": [
+        "Individual adults",
+        "Adolescents",
+        "Couples",
+        "Families",
+        "Children"
+      ],
+      "email": "drk@kanunwellness.com",
+      "education": [
+        "Psy.D., Argosy University/Twin Cities (2011)",
+        "M.A., Argosy University/Twin Cities (2008)",
+        "B.A., Psychology, Clark University (2006)"
+      ]
     }
   ],
   "location": {
-    "addressLine1": "32 S. Raymond Ave., Suite 7",
-    "city": "Pasadena",
-    "state": "CA",
-    "postalCode": "91105",
-    "inPerson": true,
-    "telehealth": true,
-    "telehealthStates": ["California", "Nevada", "New Jersey", "New York", "Texas", "Washington"]
+    "city": "Encino",
+    "state": "California",
+    "region": "Los Angeles County",
+    "serviceArea": "Los Angeles County"
   },
-  "contact": {
-    "phone": "(626) 765-9944",
-    "email": "bchasse@anchorpsychotherapy.com",
-    "website": "https://www.anchorpsychotherapy.com/",
-    "bookingUrl": "https://www.anchorpsychotherapy.com/"
-  },
-  "hours": "Please contact the practice directly for current availability. A free 30-minute consultation is available to see if we're a good fit.",
-  "freeConsultation": "Yes — a free 30-minute consultation is offered to new clients.",
   "services": [
-    "Individual therapy (adults, adolescents, and children)",
-    "Couples therapy",
-    "Family therapy",
-    "Trauma-informed therapy",
-    "EMDR and AF-EMDR (Attachment-Focused EMDR)",
-    "Internal Family Systems (IFS)",
-    "Binge eating disorder therapy",
-    "Bariatric patient assessment and therapy",
-    "High-conflict divorce and family reunification work",
-    "Co-parenting therapy",
-    "Expert testimony and court services",
-    "EMDR consultation for clinicians"
-  ],
-  "specialties": [
-    "Trauma and PTSD",
-    "EMDR and Attachment-Focused EMDR",
-    "Internal Family Systems (IFS)",
-    "Depth-oriented relational therapy",
-    "Intimate partner violence and coercive control",
-    "High-conflict divorce, co-parenting, and family reunification",
-    "Binge eating disorder and bariatric-related care",
-    "LGBTQ+ affirming care"
-  ],
-  "populationsServed": [
-    "Adults",
-    "Adolescents / teens",
-    "Children",
-    "Couples",
-    "Families",
-    "LGBTQ+ clients"
-  ],
-  "modalities": [
-    "Trauma-informed care",
-    "EMDR / AF-EMDR",
-    "Internal Family Systems (IFS)",
-    "Depth-oriented relational therapy"
+    {
+      "name": "Individual Psychotherapy",
+      "description": "Compassionate, evidence-based therapy for adults working through anxiety, depression, trauma, grief, and life transitions.",
+      "format": "In-person and telehealth"
+    },
+    {
+      "name": "Couples Therapy",
+      "description": "A safe space for partners to communicate, resolve conflict, and deepen their connection.",
+      "format": "In-person and telehealth"
+    },
+    {
+      "name": "Family Therapy",
+      "description": "Whole-family or multi-generational work to improve communication, understanding, and relationships.",
+      "format": "In-person and telehealth"
+    },
+    {
+      "name": "Reunification & Rebuild Therapy",
+      "description": "Specialized support for rebuilding trust and connection between parents and children after estrangement or conflict.",
+      "format": "In-person and telehealth"
+    },
+    {
+      "name": "Co-Parenting Mediation",
+      "description": "Professional mediation to help co-parents develop effective communication and parenting plans.",
+      "format": "In-person and telehealth"
+    },
+    {
+      "name": "Court-Ordered Services",
+      "description": "Family court consultations, custody evaluations, and expert recommendations for LA County Superior Court.",
+      "format": "In-person"
+    }
   ],
   "insurance": {
-    "note": "Insurance details are not listed publicly. Please contact the practice directly to ask about insurance, out-of-network superbills, and self-pay rates.",
-    "accepted": [],
-    "outOfNetwork": "Unknown — please confirm with the practice."
+    "acceptedPlans": "Contact office for insurance verification",
+    "notes": "Please contact us to discuss your specific insurance plan and coverage.",
+    "fees": "Sliding scale and flexible payment arrangements available",
+    "contactPhone": "+1-818-000-0000",
+    "contactEmail": "drk@kanunwellness.com"
   },
-  "fees": {
-    "note": "Session fees are not listed publicly. Please contact the practice for current rates and the free 30-minute consultation.",
-    "consultation": "Free 30-minute consultation"
-  },
-  "faqs": [
+  "faqItems": [
     {
-      "q": "How do I get started?",
-      "a": "The best first step is a free 30-minute consultation. You can reach out by phone at (626) 765-9944 or email bchasse@anchorpsychotherapy.com to schedule."
+      "question": "How do I know if therapy is right for me?",
+      "answer": "Therapy can help with many challenges: feeling stuck, relationship problems, grief, anxiety, depression, past trauma, or simply wanting to understand yourself better. If something feels heavy or you're struggling to move forward, it may be time to talk with a therapist. Dr. Kanaventi offers a free initial consultation to see if therapy feels like a good fit."
     },
     {
-      "q": "Do you offer telehealth?",
-      "a": "Yes. In-person sessions are available in Pasadena, CA, and telehealth (video) sessions are available to clients located in California, Nevada, New Jersey, New York, Texas, and Washington."
+      "question": "What is the difference between therapy and coaching?",
+      "answer": "Therapy is a clinical process designed to help you understand the roots of your feelings and behaviors, heal from trauma or loss, and develop deeper insight. It's especially helpful for anxiety, depression, unresolved pain, and relational patterns. Coaching is more future-focused and action-oriented. Dr. Kanaventi's practice offers therapy rooted in evidence-based approaches."
     },
     {
-      "q": "What kinds of therapy do you offer?",
-      "a": "The practice offers individual, couples, and family therapy with a trauma-informed approach, including EMDR/AF-EMDR and Internal Family Systems (IFS). There is also specialized work in high-conflict divorce, co-parenting, intimate partner violence, and binge eating / bariatric care."
+      "question": "How long does therapy typically take?",
+      "answer": "This varies widely depending on what you're working through and your goals. Some people benefit from short-term, focused work (10-20 sessions), while others find value in ongoing therapy (6 months to years). Dr. Kanaventi will discuss realistic timelines with you and check in regularly about progress."
     },
     {
-      "q": "Is what I share confidential?",
-      "a": "Therapy is confidential and protected by law, with a few legal exceptions every California therapist must follow — such as imminent risk of serious harm to yourself or others, and suspected abuse of a child, elder, or dependent adult. Your therapist will review these limits with you at the start of care."
+      "question": "Do you offer telehealth?",
+      "answer": "Yes. Dr. Kanaventi offers secure telehealth sessions via a HIPAA-compliant platform. Many clients find telehealth convenient and equally effective. In-person sessions are also available in Encino."
+    },
+    {
+      "question": "What if I'm in crisis?",
+      "answer": "If you're experiencing suicidal thoughts, severe self-harm urges, or an acute mental health emergency, please call 911 or go to your nearest emergency room. You can also reach the 988 Suicide & Crisis Lifeline (call or text 988) for immediate support."
+    },
+    {
+      "question": "Are sessions confidential?",
+      "answer": "Yes. Therapy is confidential under California law (Therapist-Patient Privilege). There are limited exceptions—primarily if you're an immediate danger to yourself or others, or if there's suspected child abuse or neglect. Dr. Kanaventi will explain these limits at your first session."
+    },
+    {
+      "question": "How do I get started?",
+      "answer": "Contact the office at drk@kanunwellness.com or by phone to schedule an initial consultation. You can also use our online appointment request form. Dr. Kanaventi looks forward to meeting you."
     }
   ],
   "crisisResources": {
-    "us988": "988 — Suicide & Crisis Lifeline (call or text, 24/7)",
-    "crisisTextLine": "Text HOME to 741741 — Crisis Text Line",
-    "emergency": "911 — for any immediate, life-threatening emergency",
-    "domesticViolence": "1-800-799-7233 — National Domestic Violence Hotline"
+    "title": "In Crisis? Immediate Support",
+    "resources": [
+      {
+        "name": "988 Suicide & Crisis Lifeline",
+        "description": "Free, confidential support 24/7. Call or text 988.",
+        "phone": "988"
+      },
+      {
+        "name": "Crisis Text Line",
+        "description": "Text HOME to 741741 for immediate support.",
+        "phone": "Text 741741"
+      },
+      {
+        "name": "Los Angeles County Emergency Services",
+        "description": "For immediate danger or severe mental health emergencies.",
+        "phone": "911"
+      },
+      {
+        "name": "National Domestic Violence Hotline",
+        "description": "Confidential support and resources for domestic violence. Available 24/7.",
+        "phone": "1-800-799-7233"
+      }
+    ]
   },
-  "jurisdiction": {
-    "primaryState": "California",
-    "notes": "This practice is based in California. Legal and regulatory guidance the assistant provides should reflect California law and the rules of the California Board of Behavioral Sciences (BBS)."
-  },
-  "tone": "Warm, professional, calm, and trauma-informed. Validating without being clinical or cold. Never diagnose; always invite the person to connect with the practice for personalized care."
+  "tone": {
+    "primary": "warm, validating, and trauma-informed",
+    "secondary": "professional, trustworthy, and compassionate",
+    "avoid": "clinical jargon (unless explained), shame-inducing language, dismissiveness of feelings"
+  }
 }
